@@ -24,4 +24,4 @@ pacientes no se publican.
 
 ## Contacto
 
-Fernando Icazatti
+Fernando Icazatti — fernando.icazatti@ib.edu.ar
